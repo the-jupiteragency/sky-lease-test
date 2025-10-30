@@ -8,10 +8,10 @@ import Image from "next/image";
 import { Banner } from "./Banner";
 
 const MENU_ITEMS = [
-  { label: "Our Group", href: "#our-companies" },
-  { label: "Milestone", href: "#milestones" },
+  // { label: "Milestone", href: "#milestones" },
   { label: "About", href: "#about" },
   { label: "Leasing", href: "#features" },
+  { label: "Our Group", href: "#our-companies" },
   { label: "Leadership", href: "#leadership" },
 ] as const;
 

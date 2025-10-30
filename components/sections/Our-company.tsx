@@ -61,13 +61,20 @@ export function Ourcompany() {
               passion.
             </p>
             <p className="text-muted-foreground hidden md:block">
-              SKY is a group of companies with annual turnover of EGP 4Bn and
-              more than 600 talented people to serve our stakeholders with
-              passion. SKY Holding is divided into 9 companies [ GAS
-              Mercedes-Benz - B-AUTO - B-Rental - Sky Finance - Sky Leasing &
-              Factoring - Sky Insurance Brokerage - Sky Business Services -
-              Jupiter - and Strada Properties ] and we have presence with more
-              than 15 branches across Egypt.
+              <a
+                href="https://www.sky.eg/"
+                target="_blank"
+                className=" underline text-[#0d257b]"
+              >
+                SKY
+              </a>{" "}
+              is a group of companies with annual turnover of EGP 4Bn and more
+              than 600 talented people to serve our stakeholders with passion.
+              SKY Holding is divided into 9 companies [ GAS Mercedes-Benz -
+              B-AUTO - B-Rental - Sky Finance - Sky Leasing & Factoring - Sky
+              Insurance Brokerage - Sky Business Services - Jupiter - and Strada
+              Properties ] and we have presence with more than 15 branches
+              across Egypt.
             </p>
           </div>
 

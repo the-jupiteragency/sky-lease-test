@@ -42,12 +42,12 @@ export function Team() {
     },
     {
       name: "Nehal Belal",
-      role: "Head of Sales",
+      role: "Board Member & Non-Executive Director",
       image: "/team/8.webp",
     },
     {
-      name: "Mohamed Youssef",
-      role: "Head of Information Technology",
+      name: "Mohab Belal",
+      role: "Board Member & Non-Executive Director",
       image: "/team/10.webp",
     },
   ];
@@ -80,7 +80,7 @@ export function Team() {
                     alt={member.name}
                     width={100}
                     height={100}
-                    className="h-30 w-30 rounded-full object-cover border-2"
+                    className="h-30 w-30 rounded-full object-cover border-2 border-[#0d257b]"
                   />
                   {/* <Avatar className="h-30 w-30 rounded-full">
                     <AvatarImage src={member.image} alt={member.name} />
@@ -112,7 +112,7 @@ export function Team() {
                     alt={member.name}
                     width={100}
                     height={100}
-                    className="h-35 w-35 rounded-full object-contain border-2"
+                    className="h-35 w-35 rounded-full object-contain border-2 border-[#0d257b]"
                   />
                   <div className="flex flex-col">
                     <p className="text-foreground text-base font-semibold ">

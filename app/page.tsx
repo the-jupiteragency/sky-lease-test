@@ -11,12 +11,12 @@ export default function Home() {
   return (
     <main className=" min-h-screen">
       <HeroSection />
-      <Ourcompany />
-      <Milestone />
+      {/* <Milestone /> */}
       <About />
       <Feature />
       <WeOffer />
       <Stats />
+      <Ourcompany />
       <Team />
     </main>
   );

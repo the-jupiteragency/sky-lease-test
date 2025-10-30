@@ -9,7 +9,7 @@ export async function POST(request: Request) {
 
     const { data, error } = await resend.emails.send({
       from: "SKY LEASE <onboarding@resend.dev>",
-      to: ["omar.khaled1878@gmail.com"],
+      to: ["lease@sky.eg"],
       subject: `Contact Form: ${subject}`,
       html: `
         <!DOCTYPE html>
