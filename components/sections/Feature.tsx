@@ -25,7 +25,7 @@ export function Feature() {
         <div className="w-full flex-1">
           <AspectRatio ratio={4 / 3}>
             <Image
-              src="/images/feature.webp"
+              src="/feature.webp"
               alt="Feature section image"
               fill
               className="object-cover"
